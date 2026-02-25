@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+      }
+      .rect {
+        width: 400px;
+        height: 200px;
+        background-color: red;
+        margin: 200px auto;
+        position: relative;
+        border-radius: 25px 100px 5px 5px;
+      }
+      .circle {
+        width: 100px;
+        height: 100px;
+        background-color: #000;
+        /* border: 2px solid; */
+        border-radius: 50%;
+        position: absolute;
+        bottom: -50px;
+      }
+      .circle1 {
+        left: 50px;
+      }
+      .circle2 {
+        right: 50px;
+      }
+
+      .container {
+        max-width: 300px;
+      }
+
+      .whatsapp_btn {
+        background-color: aquamarine;
+        position: fixed;
+        bottom: 50px;
+        left: 50px;
+        padding: 10px;
+        border-radius: 30px;
+      }
+
+      .navbar {
+        background-color: blue;
+        padding: 10px;
+        position: sticky;
+        top: 0;
+      }
+
+      .popup {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        display: none;
+      }
+      .popup .popup_bg {
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.8);
+      }
+
+      .popup .popup_main {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: 800px;
+        height: 300px;
+        background-color: #fff;
+        margin-left: -400px;
+        margin-top: -150px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="rect">
+      <div class="circle circle1"></div>
+      <div class="circle circle2"></div>
+    </div>
+    <div class="navbar">Navbar</div>
+    <div class="container">
+      Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit
+      atque tenetur numquam harum? Saepe distinctio adipisci placeat repellendus
+      nostrum explicabo vero qui ducimus necessitatibus expedita autem
+      excepturi, quasi id, quod temporibus iusto velit numquam? In sed id
+      deserunt fugiat similique accusamus nemo esse aperiam. Ea corrupti esse
+      libero architecto cum! Quod vel quisquam labore suscipit a. Repellendus
+      perspiciatis odio dolorum fuga fugiat, amet iure neque eligendi placeat
+      voluptatem facilis. Adipisci quas eaque, ut corrupti eos atque ducimus
+      similique ullam ab facilis qui placeat dolores asperiores quos neque enim
+      dolorum, nihil veritatis distinctio voluptas ea earum dicta laudantium
+      aspernatur! Modi quaerat repudiandae ut dolorum pariatur alias
+      voluptatibus ullam, rem quas vel a harum voluptatum nemo, porro accusamus
+      accusantium ad temporibus. Excepturi officia provident a iure placeat aut
+      totam assumenda ratione consectetur ipsam, nam dicta, temporibus illo
+      minus magni dolores dolorum modi quod repellendus voluptatem quibusdam
+      veniam laborum ipsum. At expedita ipsum ducimus, voluptatum molestias
+      voluptate sed id odio culpa fugiat, itaque nisi. Nobis assumenda eligendi
+      dolore porro quibusdam nostrum aspernatur quaerat tempora excepturi ea
+      perspiciatis blanditiis, voluptates voluptatibus modi aperiam maxime natus
+      optio quidem dolorem quis doloribus sit! Fugit inventore expedita numquam,
+      exercitationem, delectus quibusdam tempora quaerat non atque esse rerum?
+    </div>
+
+    <div class="whatsapp_btn">Whatsapp</div>
+
+    <div class="popup">
+      <div class="popup_bg"></div>
+      <div class="popup_main">Dialog Box</div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,210 @@
+@import url("https://fonts.googleapis.com/css2?family=Playwrite+CU+Guides&display=swap");
+
+@font-face {
+  font-family: "great_vibesregular";
+  src:
+    url("../fonts/greatvibes-regular-webfont.woff2") format("woff2"),
+    url("../fonts/greatvibes-regular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --primary-color: #009be1;
+  --secondary-color: #fb0;
+  --white-color: #fff;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.fixed_width {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto; /* To make center box */
+}
+
+header {
+  padding: 10px 0;
+}
+.logo {
+  max-height: 60px;
+}
+.icon {
+  color: var(--primary-color);
+}
+/* .header_contact {
+  margin-left: auto;
+} */
+.header_contact img {
+  max-height: 15px;
+}
+.header_contact .phone {
+  font-weight: bold;
+}
+.header_row {
+  display: flex;
+  justify-content: space-between; /* Horizontal */
+  align-items: center; /* Vertical */
+}
+
+nav {
+  background-color: var(--primary-color);
+}
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+nav a {
+  text-decoration: none;
+  color: #fff;
+  padding: 15px 20px;
+  display: block;
+  text-transform: uppercase;
+}
+nav li:hover a,
+nav li.current_page a {
+  background-color: var(--secondary-color);
+}
+
+.banner-section {
+  padding: 10px 0;
+}
+.banner-section img {
+  max-width: 100%;
+  border: 2px solid #009be1;
+  border-radius: 5px;
+}
+
+.about_row {
+  display: flex;
+  gap: 30px;
+}
+.about_row aside {
+  min-width: 300px;
+  width: 300px;
+  background-color: #ccc;
+  border-radius: 8px;
+  height: 330px;
+  overflow: hidden;
+}
+.notice_body {
+  padding: 20px;
+}
+.about_row ol {
+  margin: 0;
+  padding: 0;
+  list-style: inside decimal;
+}
+.about_row h4 {
+  background-color: #009be1;
+  margin: 0;
+  padding: 15px 0;
+  color: #fff;
+  text-transform: uppercase;
+  text-align: center;
+}
+.about_row h5,
+.about_row h1 {
+  margin: 0;
+}
+.about_row h1 {
+  /* font-family: "Playwrite CU Guides", cursive; */
+  font-family: "great_vibesregular";
+  text-transform: capitalize;
+  font-size: 60px;
+  color: var(--primary-color);
+}
+
+.read_more_btn {
+  background-color: #009be1;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 30px;
+  margin-top: 10px;
+  display: inline-block;
+  border-radius: 5px 30px;
+}
+.read_more_btn:hover {
+  background-color: #fb0;
+}
+
+/* Courses Pages Styles Start */
+figure {
+  margin: 0;
+}
+.card {
+  width: calc(25% - 15px);
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+
+  img {
+    max-width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+}
+.course-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+/* Courses Pages Styles End */
+
+/* Contact Page Styles Start */
+.contact_row {
+  gap: 30px;
+  display: flex;
+}
+.contact_row > div {
+  flex: 1;
+  padding: 20px;
+}
+
+.contact_form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  label {
+    display: block;
+    margin-bottom: 3px;
+
+    sup {
+      color: red;
+      font-size: 20px;
+    }
+  }
+
+  .contact-input {
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+  }
+
+  button {
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    color: var(--white-color);
+
+    &:hover {
+      /* background-color: var(--secondary-color); */
+    }
+  }
+  button:hover {
+    background-color: var(--secondary-color);
+  }
+}
+/* Contact Page Styles End */
